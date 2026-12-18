@@ -4,7 +4,7 @@ Apps Android originais, criados por **Getúllio Arnon de Melo**. Este repositór
 
 ## 🌊 Onda Brasil
 
-Rádios de todos os estados do Brasil — 1.534 estações nos 26 estados + DF, com seletor por macrorregião e por gênero — gospel, rock, sertanejo, clássicos, pagode e mais — com volume igualado entre estações, favoritas e reprodução em segundo plano.
+Rádios brasileiras por região — Sudeste completo: Minas Gerais, São Paulo, Rio de Janeiro e Espírito Santo (638 rádios) e por gênero — gospel, rock, sertanejo, clássicos, pagode e mais — com volume igualado entre estações, favoritas e reprodução em segundo plano.
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
@@ -22,7 +22,7 @@ Só quem está nos seus contatos consegue ligar para o seu chip: spam, telemarke
 
 ## 🔎 Folha Aberta
 
-Consulta pelo nome a remuneração de servidores públicos federais (Executivo Federal: civis, militares, aposentados e pensionistas), com os valores oficiais do Portal da Transparência (CGU): folha completa do mês mais recente, histórico de 6 meses com gráfico e temas visuais por profissão. Tela inicial enxuta só com a busca pelo nome; filtros de situação/tipo aparecem depois da busca, junto dos resultados (v1.1, tema escuro premium). Para buscar, cadastre a chave gratuita pessoal da API do Portal da Transparência (login gov.br) e cole no app — ela fica guardada só no seu aparelho.
+Consulta pelo nome a remuneração de servidores públicos federais (Executivo Federal: civis, militares, aposentados e pensionistas), com os valores oficiais do Portal da Transparência (CGU): folha completa do mês mais recente, histórico de 6 meses com gráfico e temas visuais por profissão. Busca por nome + órgão federal com autocomplete (exigência da API oficial) ou por CPF; filtros de situação/tipo e refino rápido de lista longa (chips de órgãos/UFs frequentes, ordenação e rolagem infinita) junto dos resultados (v1.2, tema escuro premium). Para buscar, cadastre a chave gratuita pessoal da API do Portal da Transparência (login gov.br) e cole no app — ela fica guardada só no seu aparelho.
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
