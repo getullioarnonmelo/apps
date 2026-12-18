@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/folha-aberta-v1.0/folhaaberta10.apk",
-  "sha256": "8fb34bc9173414485095cb1c4a7790fad8582e77518e361812d1214bff4a270d",
-  "size": 53749,
-  "notes": "Primeira versão do Folha Aberta: consulta pelo nome da remuneração de servidores públicos federais, com dados oficiais do Portal da Transparência (CGU), histórico de 6 meses com gráfico e temas por profissão. Para buscar, cadastre a chave gratuita da API e cole no app."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/folha-aberta-v1.1/folhaaberta11.apk",
+  "sha256": "1608338c1768b46e3a9f219d1a904b2b79c66452cb21a8bc5c069b517da6e455",
+  "size": 57845,
+  "notes": "Novo visual e organização: tema escuro premium, tela inicial enxuta só com a busca pelo nome (campo legível, teclado pronto, Enter busca, limpar fácil) e filtros de situação/tipo só depois da busca, em grade uniforme junto dos resultados."
 }
