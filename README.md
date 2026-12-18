@@ -38,6 +38,12 @@ Caçador de projetos freelancer (Workana, BuscaFreelas e 99Freelas): assistente 
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
+## 🔨 Leilão Aberto MG
+
+Leilões públicos de Minas Gerais num lugar só — imóveis da Caixa, veículos do Detran/MG segmentados por origem/condição (retomado por falta de pagamento separado de sinistrado por monta) e lotes da Receita e do Estado — com as regras do edital em linguagem simples (entrada, financiamento, taxa do leiloeiro, pagamento), modalidade online/presencial e contagem regressiva ao vivo. Verificação anti-golpe no coração do app: só fonte oficial verificada, com domínio oficial por extenso e data de conferência em cada anúncio, nenhum anúncio pago, seção "Como conferimos" e alerta "Confira antes de pagar". Lance e pagamento só no site oficial (v1.1).
+
+**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
+
 ---
 
 *Os streams de rádio pertencem às respectivas emissoras; o Onda Brasil apenas conecta aos streams públicos. Os canais do Onda TV são apenas endereços oficiais das emissoras — sinal público, player embutido oficial do YouTube ou site oficial dentro do app; marcas pertencem aos seus donos. O conteúdo do AstroDia é para entretenimento e autoconhecimento. Os dados do Folha Aberta são os publicados oficialmente pelo Portal da Transparência (CGU), pelo Portal de Dados Abertos de Minas Gerais (dados.mg.gov.br) e pelo Portal de Dados Abertos da Prefeitura de Belo Horizonte (dados.pbh.gov.br), com defasagem mensal.*
