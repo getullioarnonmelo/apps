@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/guardiao-v1.2/guardiao12.apk",
-  "sha256": "fbd0a6b636eb727e9f974129a0bebfa11c8c465126c845b343a7e5328abbbf84",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/guardiao-v1.3/guardiao13.apk",
+  "sha256": "d441e2f7adb45cd727cb0e31fed9c7839c535fab4cc4d1e1347a134c4f00caa0",
   "size": 33269,
-  "notes": "Atualizador interno: botão Verificar atualização (somente manual, nada é verificado sozinho). O bloqueio de chamadas continua 100% no aparelho, sem enviar nenhum dado."
+  "notes": "Correção: atualiza mesmo com o app aberto — ele fecha sozinho antes de instalar, sem travar no instalador. O papel de filtro de chamadas não é desativado."
 }
