@@ -4,7 +4,7 @@ Apps Android originais, criados por **Getúllio Arnon de Melo**. Este repositór
 
 ## 🌊 Onda Brasil
 
-Rádios brasileiras por região — Sudeste completo: Minas Gerais, São Paulo, Rio de Janeiro e Espírito Santo (638 rádios) e por gênero — gospel, rock, sertanejo, clássicos, pagode e mais — com volume igualado entre estações, favoritas e reprodução em segundo plano.
+Rádios brasileiras de todos os estados do Brasil (1.534 rádios nas 27 UFs), por estado e por gênero — gospel, rock, sertanejo, clássicos, pagode e mais — com volume igualado entre estações, favoritas e reprodução em segundo plano.
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
@@ -22,7 +22,7 @@ Só quem está nos seus contatos consegue ligar para o seu chip: spam, telemarke
 
 ## 🔎 Folha Aberta
 
-Consulta pelo nome a remuneração de servidores públicos em três esferas, sempre com a fonte oficial de cada uma: **Federal** (Executivo da União — civis, militares, aposentados e pensionistas — pelo Portal da Transparência/CGU, com folha completa, histórico de 6 meses com gráfico e chave gratuita pessoal guardada só no aparelho; órgão por sigla — INSS, PF, PRF, Receita, UFMG — ou por extenso, ou busca por CPF), **Estadual MG** (Executivo de Minas Gerais, ativos e aposentados incluindo PMMG, pelo Portal de Dados Abertos de MG: como lá não há consulta por nome, o app avisa o tamanho do arquivo mensal oficial — cerca de 227 MB, Wi-Fi recomendado —, baixa em streaming com progresso e cancelamento só com o seu OK, procura o nome e guarda o resultado em cache no aparelho) e **Municipal BH** (Prefeitura de Belo Horizonte: administração direta e indireta, aposentados e pensionistas do RPPS, pelo Portal de Dados Abertos da PBH, com remuneração total/benefício). Temas visuais por profissão, refino rápido de lista longa e fonte oficial citada em cada ficha (v1.3).
+Consulta pelo nome a remuneração de servidores públicos em três esferas, sempre com a fonte oficial de cada uma: **Federal** (Executivo da União — civis, militares, aposentados e pensionistas — pelo Portal da Transparência/CGU, com folha completa, histórico de 6 meses com gráfico e chave gratuita pessoal guardada só no aparelho; órgão por sigla — INSS, PF, PRF, Receita, UFMG — ou por extenso, ou busca por CPF), **Estadual MG** (Executivo de Minas Gerais, ativos e aposentados incluindo PMMG, pelo Portal de Dados Abertos de MG: como lá não há consulta por nome, o app avisa o tamanho do arquivo mensal oficial — cerca de 227 MB, Wi-Fi recomendado —, baixa em streaming com progresso e cancelamento só com o seu OK, procura o nome e guarda o resultado em cache no aparelho) e **Municipal BH** (Prefeitura de Belo Horizonte: administração direta e indireta, aposentados e pensionistas do RPPS, pelo Portal de Dados Abertos da PBH, com remuneração total/benefício). Seletor de esfera em opções grandes com nomes inteiros (Federal, Estadual MG, Municipal BH), temas visuais por profissão, refino rápido de lista longa e fonte oficial citada em cada ficha (v1.4).
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
