@@ -8,6 +8,12 @@ Rádios brasileiras de todos os estados do Brasil (1.534 rádios nas 27 UFs), po
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
+## 📺 Onda TV
+
+Canais de televisão do Brasil ao vivo — só sinal oficial e gratuito, tudo dentro do aplicativo: 6 emissoras públicas tocando direto no app, 16 canais com live oficial do YouTube no player embutido oficial (Jovem Pan News, Revista Oeste, CNN Brasil, CazéTV e mais) e 18 redes com o site oficial dentro do app (Globo, SBT, Record, Band, RedeTV! e mais, em destaque na seção TV aberta). Identidade própria azul-marinho + ciano, guia de canais com busca, filtros, favoritas e recentes (v1.1).
+
+**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
+
 ## 🔮 AstroDia
 
 Horóscopo diário dos 12 signos: Momento, Amor, Família, Trabalho e Saúde, com energia do dia, cor, número e palavra do dia. Modo leitura e modo sonoro com narração calma (Luna e Solano) sobre trilha relaxante.
@@ -28,4 +34,4 @@ Consulta pelo nome a remuneração de servidores públicos em três esferas, sem
 
 ---
 
-*Os streams de rádio pertencem às respectivas emissoras; o Onda Brasil apenas conecta aos streams públicos. O conteúdo do AstroDia é para entretenimento e autoconhecimento. Os dados do Folha Aberta são os publicados oficialmente pelo Portal da Transparência (CGU), pelo Portal de Dados Abertos de Minas Gerais (dados.mg.gov.br) e pelo Portal de Dados Abertos da Prefeitura de Belo Horizonte (dados.pbh.gov.br), com defasagem mensal.*
+*Os streams de rádio pertencem às respectivas emissoras; o Onda Brasil apenas conecta aos streams públicos. Os canais do Onda TV são apenas endereços oficiais das emissoras — sinal público, player embutido oficial do YouTube ou site oficial dentro do app; marcas pertencem aos seus donos. O conteúdo do AstroDia é para entretenimento e autoconhecimento. Os dados do Folha Aberta são os publicados oficialmente pelo Portal da Transparência (CGU), pelo Portal de Dados Abertos de Minas Gerais (dados.mg.gov.br) e pelo Portal de Dados Abertos da Prefeitura de Belo Horizonte (dados.pbh.gov.br), com defasagem mensal.*
