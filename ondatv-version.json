@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-tv-v1.0/ondatv10.apk",
-  "sha256": "d0ca3e9a588323dee567c5da843cfec0295f89238451bdff6f2c6f04136d1b04",
-  "size": 3427729,
-  "notes": "Primeira versão do Onda TV: 40 canais do Brasil ao vivo, só sinal oficial e gratuito — 6 direto no app, 16 na live oficial do YouTube e 18 no site/app oficial da emissora."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-tv-v1.1/ondatv11.apk",
+  "sha256": "e32523b6098d745868926f237839b4c650e498d31c8a38a7f6f7d9fc78cea3d9",
+  "size": 3435921,
+  "notes": "Nova identidade visual própria de TV (azul-marinho + ciano), seção TV aberta em destaque com Globo, SBT, Record, Band e RedeTV! logo na abertura, e tudo dentro do aplicativo: live oficial do YouTube no player embutido oficial e site oficial das emissoras em tela interna, sem sair do app."
 }
