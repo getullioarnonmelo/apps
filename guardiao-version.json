@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/guardiao-v1.2/guardiao12.apk",
+  "sha256": "fbd0a6b636eb727e9f974129a0bebfa11c8c465126c845b343a7e5328abbbf84",
+  "size": 33269,
+  "notes": "Atualizador interno: botão Verificar atualização (somente manual, nada é verificado sozinho). O bloqueio de chamadas continua 100% no aparelho, sem enviar nenhum dado."
+}
