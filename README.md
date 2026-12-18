@@ -10,7 +10,7 @@ Rádios brasileiras de todos os estados do Brasil (1.534 rádios nas 27 UFs), po
 
 ## 📺 Onda TV
 
-Canais de televisão do Brasil ao vivo — só sinal oficial e gratuito, tudo dentro do aplicativo: 6 emissoras públicas tocando direto no app, 16 canais com live oficial do YouTube no player embutido oficial (Jovem Pan News, Revista Oeste, CNN Brasil, CazéTV e mais) e 18 redes com o site oficial dentro do app (Globo, SBT, Record, Band, RedeTV! e mais, em destaque na seção TV aberta). Identidade própria azul-marinho + ciano, guia de canais com busca, filtros, favoritas e recentes (v1.1).
+Canais de televisão do Brasil ao vivo — só sinal oficial e gratuito, tudo dentro do aplicativo: 6 emissoras públicas tocando direto no app, 16 canais com live oficial do YouTube no player embutido oficial (Jovem Pan News, Revista Oeste, CNN Brasil, CazéTV e mais) e 18 redes com o site oficial dentro do app (Globo, SBT, Record, Band, RedeTV! e mais, em destaque na seção TV aberta). Identidade própria azul-marinho + ciano, guia de canais em visualização única — uma rolagem vertical só, TV aberta em destaque na mesma lista — com busca, filtros, favoritas e recentes (v1.2).
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
