@@ -1,8 +1,1 @@
-{
-  "versionCode": 10,
-  "versionName": "2.8",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-brasil-v2.8/ondabrasil28.apk",
-  "sha256": "f4a69d809fbe470b5310c8582021de7bae82270b9f6064648060e5c2fb96ec2c",
-  "size": 3489239,
-  "notes": "Correção: atualiza mesmo com o app aberto — ele para a rádio, encerra o serviço e fecha sozinho antes de instalar, sem travar no instalador."
-}
+{"versionCode": 11, "versionName": "2.9", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-brasil-v2.9/ondabrasil29.apk", "sha256": "781e2bd74d46770c7c9b7f94277ee08a947e17a9d1f113ca4999a90dd686d664", "size": 3497431, "notes": "Sudeste completo: Rio de Janeiro (99 rádios) e Espírito Santo (24 rádios) entraram, junto com Minas Gerais e São Paulo — 638 rádios. Seletor de região em grade com os quatro estados."}
