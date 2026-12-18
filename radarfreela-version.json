@@ -1,8 +1,1 @@
-{
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v1.0/radarfreela10.apk",
-  "sha256": "36c8cd20b444b12f0aa238465725c22727994b7c9a6ff7cddf311a075553b818",
-  "size": 49653,
-  "notes": "Radar Freela v1.0 — Fase 1 Brasil: varredura das listagens públicas (99Freelas e BuscaFreelas; Workana dentro do app), proposta pronta e acompanhamento até a contratação."
-}
+{"versionCode": 2, "versionName": "1.1", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v1.1/radarfreela11.apk", "sha256": "c270d094cb57ec6899b58c67a18c5765c6111c1f3942c08ce2b0f0c1110b9023", "size": 53749, "notes": "Importar projeto pelo compartilhar ou colando link, atalhos de busca da Workana, selo de viabilidade, Aprovar/Descartar, varredura automática a cada 6 horas com o app aberto e botão Atualizar em destaque."}
