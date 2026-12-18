@@ -4,7 +4,7 @@ Apps Android originais, criados por **Getúllio Arnon de Melo**. Este repositór
 
 ## 🌊 Onda Brasil
 
-Rádios brasileiras por região (Minas Gerais e São Paulo) e por gênero — gospel, rock, sertanejo, clássicos, pagode e mais — com volume igualado entre estações, favoritas e reprodução em segundo plano.
+Rádios brasileiras por região — Sudeste completo: Minas Gerais, São Paulo, Rio de Janeiro e Espírito Santo (638 rádios) e por gênero — gospel, rock, sertanejo, clássicos, pagode e mais — com volume igualado entre estações, favoritas e reprodução em segundo plano.
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
