@@ -12,5 +12,10 @@ Horóscopo diário dos 12 signos: Momento, Amor, Família, Trabalho e Saúde, co
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
+## 🛡️ Guardião de Chamadas
+Só quem está nos seus contatos consegue ligar para o seu chip: spam, telemarketing e número estranho são barrados antes de tocar, usando o filtro oficial de chamadas do Android. O bloqueio é 100% no aparelho, sem enviar nenhum dado; a internet só é usada quando você toca em "Verificar atualização".
+
+**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
+
 ---
 *Os streams de rádio pertencem às respectivas emissoras; o Onda Brasil apenas conecta aos streams públicos. O conteúdo do AstroDia é para entretenimento e autoconhecimento.*
