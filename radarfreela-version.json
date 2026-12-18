@@ -1,1 +1,8 @@
-{"versionCode": 5, "versionName": "1.4", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v1.4/radarfreela14.apk", "notes": "Tela limpa, abas separadas, contas com selo de conectado e Sobre em pop-up com atualização.", "sha256": "bbc35226ab79b05b418cc24a3713fc1c1afb2f4f3293a47bf78bf46b6af8ed86", "size": 61941}
+{
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v1.6/radarfreela16.apk",
+  "sha256": "2de81ce14f5046bcc0dbc07dd193fa9e831c20276b98d3fde3c11dd327b5f198",
+  "size": 66037,
+  "notes": "Abas alinhadas sem quebra, visual mais limpo e verificação de conexão dos portais pelo app, com aviso de login quando desconectado."
+}
