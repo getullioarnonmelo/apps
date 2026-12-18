@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/astrodia-v1.4/astrodia14.apk",
-  "sha256": "f28a35e7efa70f0342ef4e6d04bde4ab9b41b5dfb368c76ebc4ab54736b85768",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/astrodia-v1.5/astrodia15.apk",
+  "sha256": "f411c98ac71a7fd06013f828ca8dc33fafd3fc5ef6e87942e1cdb22a76dff18e",
   "size": 53749,
-  "notes": "Atualizador interno ativado. Horóscopo diário com Momento, Amor, Família, Trabalho e Saúde, leitura e narração calma com Luna e Solano."
+  "notes": "Correção: atualiza mesmo com o app aberto — ele para a voz e a trilha e fecha sozinho antes de instalar, sem travar no instalador."
 }
