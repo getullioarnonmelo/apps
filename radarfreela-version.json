@@ -1,8 +1,1 @@
-{
-  "versionCode": 21,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v3.0/radarfreela30.apk",
-  "sha256": "cfea30cc026fd607c27ee7851c57437cc4dc8e03639b7af4f80f53546db81a75",
-  "size": 102901,
-  "notes": "Link direto do portal no topo do detalhe e em cada cartão do Acompanhar; envio iniciado vira pendência visível em Acompanhar; recuperação independente do cache; trava anti-duplicação também para envio iniciado."
-}
+{"versionCode": 22, "versionName": "3.1", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v3.1/radarfreela31.apk", "notes": "Limite de 2.000 caracteres da proposta: contador visível ao vivo, aviso com quantos caracteres passaram e confirmação antes de enviar ou copiar acima do limite. Nada é apagado automaticamente.", "sha256": "4fdb01119b21bc4fdb3345b090813f96e4e51c6065da2dc50f8c48112194a3ee", "size": 102901}
