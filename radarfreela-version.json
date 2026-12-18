@@ -1,8 +1,1 @@
-{
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v1.2/radarfreela12.apk",
-  "notes": "Primeiro acesso às plataformas: criar conta ou fazer login dentro do app, sem guardar senha. Varredura ampliada para TI/desenvolvimento em geral, com selo de viabilidade honesto.",
-  "sha256": "72d8082bcf8a184bffe718527e9ff097f28c42416f6ff8c5cd062d8f65682569",
-  "size": 61941
-}
+{"versionCode": 4, "versionName": "1.3", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v1.3/radarfreela13.apk", "notes": "Tela limpa: projetos primeiro, importar e buscas da Workana em seção recolhível, filtros sem palavra cortada.", "sha256": "53bf6be4c070dacd7222bdbaf1ea752a9f1ba8395991bcc6a1df8b61524b963c", "size": 61941}
