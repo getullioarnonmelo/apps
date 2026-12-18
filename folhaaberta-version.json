@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/folha-aberta-v1.1/folhaaberta11.apk",
-  "sha256": "1608338c1768b46e3a9f219d1a904b2b79c66452cb21a8bc5c069b517da6e455",
-  "size": 57845,
-  "notes": "Novo visual e organização: tema escuro premium, tela inicial enxuta só com a busca pelo nome (campo legível, teclado pronto, Enter busca, limpar fácil) e filtros de situação/tipo só depois da busca, em grade uniforme junto dos resultados."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/folha-aberta-v1.2/folhaaberta12.apk",
+  "sha256": "ddb9ac3fefd647b4fa2437ae6e368e5d6a031b9ee3a9a1159bbeddfa05ae11ff",
+  "size": 66037,
+  "notes": "Correção do erro 400 na busca: a API oficial do Portal da Transparência exige nome + órgão federal (ou CPF), então agora você escolhe o órgão com autocomplete ou busca pelo CPF. Lista longa tratada: contador de resultados, refino rápido com chips de órgãos e UFs frequentes, filtro instantâneo, ordenação, rolagem infinita e termo buscado em destaque."
 }
