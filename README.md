@@ -22,7 +22,7 @@ Só quem está nos seus contatos consegue ligar para o seu chip: spam, telemarke
 
 ## 🔎 Folha Aberta
 
-Consulta pelo nome a remuneração de servidores públicos federais (Executivo Federal: civis, militares, aposentados e pensionistas), com os valores oficiais do Portal da Transparência (CGU): folha completa do mês mais recente, histórico de 6 meses com gráfico e temas visuais por profissão. Para buscar, cadastre a chave gratuita pessoal da API do Portal da Transparência (login gov.br) e cole no app — ela fica guardada só no seu aparelho.
+Consulta pelo nome a remuneração de servidores públicos federais (Executivo Federal: civis, militares, aposentados e pensionistas), com os valores oficiais do Portal da Transparência (CGU): folha completa do mês mais recente, histórico de 6 meses com gráfico e temas visuais por profissão. Tela inicial enxuta só com a busca pelo nome; filtros de situação/tipo aparecem depois da busca, junto dos resultados (v1.1, tema escuro premium). Para buscar, cadastre a chave gratuita pessoal da API do Portal da Transparência (login gov.br) e cole no app — ela fica guardada só no seu aparelho.
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
