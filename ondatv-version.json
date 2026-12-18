@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-tv-v1.1/ondatv11.apk",
-  "sha256": "e32523b6098d745868926f237839b4c650e498d31c8a38a7f6f7d9fc78cea3d9",
-  "size": 3435921,
-  "notes": "Nova identidade visual própria de TV (azul-marinho + ciano), seção TV aberta em destaque com Globo, SBT, Record, Band e RedeTV! logo na abertura, e tudo dentro do aplicativo: live oficial do YouTube no player embutido oficial e site oficial das emissoras em tela interna, sem sair do app."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-tv-v1.2/ondatv12.apk",
+  "notes": "Visualização única: uma rolagem vertical só, TV aberta na mesma lista, sem faixa horizontal. Chips quebram de linha. Tudo dentro do aplicativo.",
+  "sha256": "7fb8ed61d5191fd8c9d377c628e9263ace7421403ab397c0490a1b57db2cc689",
+  "size": 3435921
 }
