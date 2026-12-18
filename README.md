@@ -34,7 +34,7 @@ Consulta pelo nome a remuneração de servidores públicos em três esferas, sem
 
 ## 🎯 Radar Freela
 
-Caçador de projetos freelancer (Workana, BuscaFreelas e 99Freelas): varredura das listagens públicas a cada 6 horas com o app aberto, botão Atualizar em destaque, importar projeto pelo compartilhar ou colando o link, atalhos de busca da Workana dentro do app, selo de viabilidade, proposta montada com preço e acompanhamento até a contratação. Login, captcha e envio são sempre manuais, na página oficial (v1.1).
+Caçador de projetos freelancer (Workana, BuscaFreelas e 99Freelas): assistente de primeiro acesso com cadastro ou login na página oficial dentro do app (sem guardar senha), varredura das listagens públicas de TI/desenvolvimento em geral — Android, web, sistemas, APIs, automações, dados, manutenção, Java/Grails, Python e mais — a cada 6 horas com o app aberto, botão Atualizar em destaque, importar projeto pelo compartilhar ou colando o link, atalhos de busca da Workana dentro do app, selo de viabilidade honesto, proposta montada com preço e acompanhamento até a contratação. Login, captcha e envio são sempre manuais, na página oficial (v1.2).
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
