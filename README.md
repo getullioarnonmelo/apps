@@ -32,6 +32,12 @@ Consulta pelo nome a remuneração de servidores públicos em três esferas, sem
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
+## 🎯 Radar Freela
+
+Caçador de projetos freelancer (Fase 1 Brasil: Workana, BuscaFreelas e 99Freelas): varredura das listagens públicas, filtro por aderência, concorrência e orçamento, proposta pronta para copiar e enviar manualmente, acompanhamento até a contratação e perfil essencial pronto para colar nos sites. Visual claro e calmo, sem poluição. Login, captcha e envio são sempre do próprio usuário, na página oficial dentro do app — nada é contornado nem enviado automaticamente (v1.0).
+
+**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
+
 ---
 
 *Os streams de rádio pertencem às respectivas emissoras; o Onda Brasil apenas conecta aos streams públicos. Os canais do Onda TV são apenas endereços oficiais das emissoras — sinal público, player embutido oficial do YouTube ou site oficial dentro do app; marcas pertencem aos seus donos. O conteúdo do AstroDia é para entretenimento e autoconhecimento. Os dados do Folha Aberta são os publicados oficialmente pelo Portal da Transparência (CGU), pelo Portal de Dados Abertos de Minas Gerais (dados.mg.gov.br) e pelo Portal de Dados Abertos da Prefeitura de Belo Horizonte (dados.pbh.gov.br), com defasagem mensal.*
