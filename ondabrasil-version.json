@@ -1,1 +1,8 @@
-{"versionCode": 12, "versionName": "3.0", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-brasil-v3.0/ondabrasil30.apk", "notes": "Rádios de todos os estados do Brasil: 1.534 estações nos 26 estados + DF, seletor de estados por macrorregião e busca pelo nome em todo o Brasil.", "sha256": "d01f491edb593cbcbf39f702bae1eb213954497577cfcd06d6c8b89c4ab42cad", "size": 3562967}
+{
+  "versionCode": 13,
+  "versionName": "3.1",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-brasil-v3.1/ondabrasil31.apk",
+  "sha256": "d3d44059781fa3e6287a624902e8b618a605c4283426b2be6a18b80e0e4d7c66",
+  "size": 3562967,
+  "notes": "Busca sem delay: digitar na lupa ficou fluido, mantendo a busca no Brasil inteiro."
+}
