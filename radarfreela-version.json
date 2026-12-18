@@ -1,1 +1,8 @@
-{"versionCode": 20, "versionName": "2.9", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v2.9/radarfreela29.apk", "sha256": "f6efda8acc284eda9c3844a85dc6696fe74c6f7b211d20dfd42a32f37400adb5", "size": 98805, "notes": "Trava contra proposta duplicada: projeto com proposta registrada mostra banner de proposta já enviada com status, valor e prazo, ação principal Ver em Acompanhar, selo na lista e confirmação antes de pedir ou enviar outra proposta."}
+{
+  "versionCode": 21,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radar-freela-v3.0/radarfreela30.apk",
+  "sha256": "cfea30cc026fd607c27ee7851c57437cc4dc8e03639b7af4f80f53546db81a75",
+  "size": 102901,
+  "notes": "Link direto do portal no topo do detalhe e em cada cartão do Acompanhar; envio iniciado vira pendência visível em Acompanhar; recuperação independente do cache; trava anti-duplicação também para envio iniciado."
+}
