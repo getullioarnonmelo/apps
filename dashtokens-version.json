@@ -1,8 +1,1 @@
-{
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.0/dashtokens10.apk",
-  "sha256": "bb191c67417a1e4dbc3b907561c2c7846f0771e08107333928aaf2480c312023",
-  "size": 45889,
-  "notes": "Login com usuário e senha, biometria opcional, cards e gasto por dia com filtros."
-}
+{"versionCode": 2, "versionName": "1.1", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.1/dashtokens11.apk", "sha256": "2b4fca578a1037f0db460345934fd3675101808eb42bf2b0615bcfbbd924d9eb", "size": 45889, "notes": "Cards e filtros das novas reservas gratuitas Groq e Cloudflare, na ordem da fila da central. Groq aguardando a chave aparece de forma honesta, sem custo inventado."}
