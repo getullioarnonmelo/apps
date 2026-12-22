@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/vigia-v1.0/vigia10.apk",
+  "sha256": "221cd78cff6496b84dfbdbb85a1e1a62916f35c91e19f1ab33900b5469790701",
+  "size": 103620,
+  "notes": "Fase 1: sessão com biometria, botão flutuante, enxerga a tela e responde por voz e texto. Não toca em outros apps."
+}
