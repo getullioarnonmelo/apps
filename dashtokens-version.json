@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.5/dashtokens15.apk",
-  "sha256": "661f12560e877126d396539b4e8a0f10fac5d2f31a4f4aeed6f4b22993ebbb8e",
-  "size": 45889,
-  "notes": "Leitura de todas as plataformas a cada início de sessão. Arraste para baixo para atualizar na hora."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.6/dashtokens16.apk",
+  "sha256": "6f4da2af0e02097163ee9329cd20510e66cb3d9aabbb672dcc2fc4c618419882",
+  "size": 49985,
+  "notes": "Tokens adicionais do Muse no card: quantos restam, percentual usado e validade. Arraste para baixo para atualizar na hora."
 }
