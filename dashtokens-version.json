@@ -1,1 +1,8 @@
-{"versionCode": 5, "versionName": "1.4", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.4/dashtokens14.apk", "sha256": "bbcfc3fe1a2ece95b795e1a549ec34c2bd6cb4fdadc6bedf5dabbfc9974ade50", "size": 45889, "notes": "Leitura do Muse sob demanda ao entrar no app, sem botão de atualizar."}
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.5/dashtokens15.apk",
+  "sha256": "661f12560e877126d396539b4e8a0f10fac5d2f31a4f4aeed6f4b22993ebbb8e",
+  "size": 45889,
+  "notes": "Leitura de todas as plataformas a cada início de sessão. Arraste para baixo para atualizar na hora."
+}
