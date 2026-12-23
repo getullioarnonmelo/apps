@@ -1,8 +1,0 @@
-{
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/folha-aberta-v1.4/folhaaberta14.apk",
-  "sha256": "fe8e48031787ca7d475e6d201b107e7b182c5b6b154bb4ff0c2f092abd784d90",
-  "size": 90613,
-  "notes": "Correção visual: seletor de esfera empilhado com nomes inteiros (Federal, Estadual MG, Municipal BH) e descrição de cada opção — nada de palavra cortada. Auditoria de textos no app inteiro (chips, selos, campos, diálogos e gráfico), inclusive com a fonte do sistema grande."
-}
