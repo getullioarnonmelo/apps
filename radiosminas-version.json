@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.1/radiosminas11.apk",
-  "sha256": "02828073f7d9bb7964d055455db09fcc72447323cabfc68413168ef70bfe0990",
-  "size": 3228442,
-  "notes": "Fase 1: 168 rádios mineiras validadas, lista por cidade, busca, favoritas e recentes, player estável em segundo plano com notificação na cortina, pausa ao tirar o fone e tela de log com filtro de erros e compartilhar."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.2/radiosminas12.apk",
+  "sha256": "d9af75a4e904bfcb451d3cd27dd169d203ab304cf0a97ba4388e57ade86f227a",
+  "size": 3232538,
+  "notes": "Mesmo volume entre rádios: estação alta baixa, estação baixa sobe, mantendo a qualidade. Equalizador Normal, Grave, Voz e Brilho nos ajustes. Abas secundárias por gênero: sertanejo, gospel, rock, notícias, pop e mais."
 }
