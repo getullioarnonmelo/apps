@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-mg-v2.0/ondamg20.apk",
-  "sha256": "f3010a5f3b8d432cf01795752ff74f7ab868d5b3cdea03bcb3650b83bc01befe",
-  "size": 3327494,
-  "notes": "Novo nome e nova logo: agora é Onda MG, com a logo vencedora do concurso entre as IAs da casa e cores harmonizadas. Favoritas e recentes ficam."
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-mg-v2.1/ondamg21.apk",
+  "sha256": "836e6420d2c8f6a06c62e18380966edf28f7a3e4c12936828bb2041d19e076a6",
+  "size": 3327720,
+  "notes": "Botão power de encerrar na notificação da cortina, alinhado ao título da rádio e com cor que acompanha a capa da estação. Um toque para a rádio, encerra o serviço e some a notificação."
 }
