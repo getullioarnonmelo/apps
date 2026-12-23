@@ -1,1 +1,8 @@
-{"versionCode":3,"versionName":"1.2","apkUrl":"https://github.com/getullioarnonmelo/apps/releases/download/volume-livre-v1.2/volumelivre12.apk","sha256":"bf73d324024eaa54e4b4f03708b68c6eaa7455aa75fbb26d4c847e899f87e855","size":830866,"notes":"Tela simples e inovadora só com botão mais e menos grandes, nível animado e tema clean claro/escuro. Máximo seguro é controle interno que limita o botão mais, sem preset na tela."}
+{
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/volume-livre-v1.3/volumelivre13.apk",
+  "sha256": "60911a1107c6156d313a4d72b97f37f6d5d43a2d05d1365a9926c3ad28eb7f92",
+  "size": 830866,
+  "notes": "Crédito de criador agora é da empresa GM Tech e a tela Sobre ficou bonita e clean: ícone, nome, selo da empresa, texto curto e versão. Sem mudança nos botões de volume ou nos seus ajustes."
+}
