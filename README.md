@@ -31,3 +31,11 @@ Visualizador de questionários com ranking das IAs: todas fazem os exercícios a
 Controle fino de volume além dos limites do sistema, só com botões grandes de mais e menos, ganho extra com limitador e máximo seguro como controle interno.
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
+
+---
+
+## 📻 Onda MG
+
+As rádios de Minas, numa onda só: 161 emissoras mineiras provadas tocando, por cidade e gênero, com logo original de cada estação, programa/música atual quando a emissora envia, mesmo volume entre rádios, equalizador, favoritas e player na cortina com anterior/próxima.
+
+**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
