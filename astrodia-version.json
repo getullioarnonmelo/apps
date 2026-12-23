@@ -1,8 +1,0 @@
-{
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/astrodia-v1.5/astrodia15.apk",
-  "sha256": "f411c98ac71a7fd06013f828ca8dc33fafd3fc5ef6e87942e1cdb22a76dff18e",
-  "size": 53749,
-  "notes": "Correção: atualiza mesmo com o app aberto — ele para a voz e a trilha e fecha sozinho antes de instalar, sem travar no instalador."
-}
