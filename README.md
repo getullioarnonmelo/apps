@@ -2,17 +2,7 @@
 
 Apps Android originais, criados por **Getúllio Arnon de Melo**. Este repositório guarda os downloads oficiais e os arquivos de versão usados pelo atualizador interno de cada app.
 
-## 🌊 Onda Brasil
 
-Rádios brasileiras de todos os estados do Brasil (1.534 rádios nas 27 UFs), por estado e por gênero — gospel, rock, sertanejo, clássicos, pagode e mais — com volume igualado entre estações, favoritas e reprodução em segundo plano.
-
-**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
-
-## 📺 Onda TV
-
-Canais de televisão do Brasil ao vivo — só sinal oficial e gratuito, tudo dentro do aplicativo: 6 emissoras públicas tocando direto no app, 16 canais com live oficial do YouTube no player embutido oficial (Jovem Pan News, Revista Oeste, CNN Brasil, CazéTV e mais) e 18 redes com o site oficial dentro do app (Globo, SBT, Record, Band, RedeTV! e mais, em destaque na seção TV aberta). Identidade própria azul-marinho + ciano, guia de canais em visualização única — uma rolagem vertical só, TV aberta em destaque na mesma lista — com busca, filtros, favoritas e recentes (v1.2).
-
-**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
 ## 🔮 AstroDia
 
@@ -38,12 +28,7 @@ Caçador de projetos freelancer (Workana, BuscaFreelas e 99Freelas): assistente 
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
-## 🔨 Leilão Aberto MG
-
-Leilões públicos de Minas Gerais num lugar só — imóveis da Caixa, veículos do Detran/MG segmentados por origem/condição (retomado por falta de pagamento separado de sinistrado por monta) e lotes da Receita e do Estado — com as regras do edital em linguagem simples (entrada, financiamento, taxa do leiloeiro, pagamento), modalidade online/presencial e contagem regressiva ao vivo. Verificação anti-golpe no coração do app: só fonte oficial verificada, com domínio oficial por extenso e data de conferência em cada anúncio, nenhum anúncio pago, seção "Como conferimos" e alerta "Confira antes de pagar". Anúncio e login acontecem dentro do app, no navegador interno com o domínio oficial sempre à mostra; tela "Minhas contas" com login antecipado por portal (Trânsito MG/Seg.ID, Caixa, Receita/e-CAC, Governo de MG e leiloeiro oficial) e sessão guardada no aparelho. Veículos por lote direto: 312 lotes do Detran/MG com modelo/ano, cidade/pátio, valor inicial e tipo conservado/sucata como na fonte oficial. Lance e pagamento só no site oficial (v1.4).
-
-**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
 ---
 
-*Os streams de rádio pertencem às respectivas emissoras; o Onda Brasil apenas conecta aos streams públicos. Os canais do Onda TV são apenas endereços oficiais das emissoras — sinal público, player embutido oficial do YouTube ou site oficial dentro do app; marcas pertencem aos seus donos. O conteúdo do AstroDia é para entretenimento e autoconhecimento. Os dados do Folha Aberta são os publicados oficialmente pelo Portal da Transparência (CGU), pelo Portal de Dados Abertos de Minas Gerais (dados.mg.gov.br) e pelo Portal de Dados Abertos da Prefeitura de Belo Horizonte (dados.pbh.gov.br), com defasagem mensal.*
+*O conteúdo do AstroDia é para entretenimento e autoconhecimento. Os dados do Folha Aberta são os publicados oficialmente pelo Portal da Transparência (CGU), pelo Portal de Dados Abertos de Minas Gerais (dados.mg.gov.br) e pelo Portal de Dados Abertos da Prefeitura de Belo Horizonte (dados.pbh.gov.br), com defasagem mensal.*
