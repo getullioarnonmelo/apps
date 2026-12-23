@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/guardiao-v1.3/guardiao13.apk",
-  "sha256": "d441e2f7adb45cd727cb0e31fed9c7839c535fab4cc4d1e1347a134c4f00caa0",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/guardiao-v1.4/guardiao14.apk",
+  "sha256": "abc4585aa42d358ce9b68d7a04441eaf022f10cb331a2879a0a080994b1ae380",
   "size": 33269,
-  "notes": "Correção: atualiza mesmo com o app aberto — ele fecha sozinho antes de instalar, sem travar no instalador. O papel de filtro de chamadas não é desativado."
+  "notes": "Crédito de criador agora é da empresa GM Tech, com selo limpo no rodapé da tela. Sem mudança no bloqueio de chamadas, nos seus ajustes ou no histórico."
 }
