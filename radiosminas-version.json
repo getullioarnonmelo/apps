@@ -1,1 +1,8 @@
-{"versionCode": 6, "versionName": "1.5", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.5/radiosminas15.apk", "sha256": "266e5e8cc3220184a7f5c0c1468c87c3085c5f6d9706ffb62ca5b2c9d24c8f03", "size": 3236634, "notes": "Liberdade identificada por cidade: Belo Horizonte 92,9, Jaíba 87,9 e Patos de Minas 101,1 são emissoras diferentes, sem duplicada. Cache antigo de catálogo nunca vence o catálogo do app."}
+{
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.6/radiosminas16.apk",
+  "sha256": "f1412086ecf1dbec5693b846e2637dc20355b9be68231eecdd304eff23b710c5",
+  "size": 3236781,
+  "notes": "Anterior e próxima na cortina: muda de rádio na sequência da aba onde ela foi escolhida (home, cidade, gênero, favoritas, recentes ou busca), mantendo Pausar e Fechar."
+}
