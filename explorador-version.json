@@ -1,1 +1,8 @@
-{"apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/explorador-v1.6/explorador16.apk", "notes": "Dash das IAs só em percentual, sem contagem de acertos/erros: % de acertos, % de erros e confiança baseada nos acertos de cada IA, ponderada pela quantidade medida, no total acumulado de todos os exercícios juntos. Cores em gradiente: verde quem mais acerta, vermelho quem mais erra, tons misturados nas medianas. NVIDIA incluída no Dash, zerar acumulado mantido.", "sha256": "4497674ef8c37ea6b5cfc6232c9dfa8ee8a808643b5623be9651527b1a1d41ef", "size": 83088, "versionCode": 7, "versionName": "1.6"}
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/explorador-v1.7/explorador17.apk",
+  "sha256": "b9468d1f5f35808f185ffe3c3f6412650dc262e2018d16f6175dec4a2f140b10",
+  "size": 83088,
+  "notes": "Crédito de criador agora é da empresa GM Tech e a tela Sobre ficou bonita e clean: ícone, nome, selo da empresa, texto curto e versão. Sem mudança no ranking das IAs ou nos seus dados."
+}
