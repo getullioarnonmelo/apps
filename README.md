@@ -1,9 +1,6 @@
-# Apps de Getúllio Arnon de Melo
+# Apps da GM Tech
 
-Apps Android originais, criados por **Getúllio Arnon de Melo**. Este repositório guarda os downloads oficiais e os arquivos de versão usados pelo atualizador interno de cada app.
-
-
-
+Apps Android originais, criados pela **GM Tech**. Este repositório guarda os downloads oficiais e os arquivos de versão usados pelo atualizador interno de cada app.
 
 ## 🛡️ Guardião de Chamadas
 
@@ -11,8 +8,26 @@ Só quem está nos seus contatos consegue ligar para o seu chip: spam, telemarke
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
+---
 
+## 📊 Dash de Tokens
+
+Acompanhe o uso e o custo estimado das IAs da central: visão geral, gasto por dia e contas, com login protegido e biometria opcional.
+
+**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
 
 ---
 
-**
+## 🧭 Explorador
+
+Visualizador de questionários com ranking das IAs: todas fazem os exercícios ao mesmo tempo e às cegas; unânime marca sozinha, divergência você escolhe no ranking de votos.
+
+**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
+
+---
+
+## 🔊 Volume Livre
+
+Controle fino de volume além dos limites do sistema, só com botões grandes de mais e menos, ganho extra com limitador e máximo seguro como controle interno.
+
+**[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
