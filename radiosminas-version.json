@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.2/radiosminas12.apk",
-  "sha256": "d9af75a4e904bfcb451d3cd27dd169d203ab304cf0a97ba4388e57ade86f227a",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.3/radiosminas13.apk",
+  "sha256": "541216b68a418bcf8b01861d960bf214ec0d8f3cacf817976fb4713799060ac9",
   "size": 3232538,
-  "notes": "Mesmo volume entre rádios: estação alta baixa, estação baixa sobe, mantendo a qualidade. Equalizador Normal, Grave, Voz e Brilho nos ajustes. Abas secundárias por gênero: sertanejo, gospel, rock, notícias, pop e mais."
+  "notes": "Abas de gênero agora contam as rádios da cidade aberta, sem aba contando rádio de outro lugar. Entraram Itatiaia 95,7, Fã FM 91,7 (a O Tempo encerrou), 98 FM 98,3 e CDL FM 102,9. Duplicadas removidas, nome sem corte no player e equalizador mostrando a escolha certa."
 }
