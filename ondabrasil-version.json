@@ -1,8 +1,0 @@
-{
-  "versionCode": 13,
-  "versionName": "3.1",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-brasil-v3.1/ondabrasil31.apk",
-  "sha256": "d3d44059781fa3e6287a624902e8b618a605c4283426b2be6a18b80e0e4d7c66",
-  "size": 3562967,
-  "notes": "Busca sem delay: digitar na lupa ficou fluido, mantendo a busca no Brasil inteiro."
-}
