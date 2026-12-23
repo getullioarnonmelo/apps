@@ -1,8 +1,0 @@
-{
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-tv-v1.2/ondatv12.apk",
-  "notes": "Visualização única: uma rolagem vertical só, TV aberta na mesma lista, sem faixa horizontal. Chips quebram de linha. Tudo dentro do aplicativo.",
-  "sha256": "7fb8ed61d5191fd8c9d377c628e9263ace7421403ab397c0490a1b57db2cc689",
-  "size": 3435921
-}
