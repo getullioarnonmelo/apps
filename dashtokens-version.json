@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.6/dashtokens16.apk",
-  "sha256": "6f4da2af0e02097163ee9329cd20510e66cb3d9aabbb672dcc2fc4c618419882",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.7/dashtokens17.apk",
+  "sha256": "15ba6121651ef1f38ff9d6595dc33430d7593b4fe1c0c4227749aa6edf80fc64",
   "size": 49985,
-  "notes": "Tokens adicionais do Muse no card: quantos restam, percentual usado e validade. Arraste para baixo para atualizar na hora."
+  "notes": "Crédito de criador agora é da empresa GM Tech, com selo limpo no login e no rodapé. Painel web da central idem. Sem mudança nos dados ou no login."
 }
