@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.0/radiosminas10.apk",
+  "sha256": "ac5994926aa78a7e257f84baa848e3f5dfd25b22b0aff2cb90b05b9b161f7120",
+  "size": 3224132,
+  "notes": "Fase 1: 168 rádios mineiras validadas, lista por cidade, busca, favoritas e recentes, player estável em segundo plano com notificação na cortina e pausa ao tirar o fone."
+}
