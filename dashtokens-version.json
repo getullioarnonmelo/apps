@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.7/dashtokens17.apk",
-  "sha256": "15ba6121651ef1f38ff9d6595dc33430d7593b4fe1c0c4227749aa6edf80fc64",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.8/dashtokens18.apk",
+  "sha256": "31d514746a77bce3cd3d30f67f7a626263ee5d1ff18568535d0d7845fc8681fa",
   "size": 49985,
-  "notes": "Crédito de criador agora é da empresa GM Tech, com selo limpo no login e no rodapé. Painel web da central idem. Sem mudança nos dados ou no login."
+  "notes": "Correção de lentidão: abre mostrando os dados salvos e atualiza em segundo plano, com botão tentar de novo se a central demorar. Crédito GM Tech."
 }
