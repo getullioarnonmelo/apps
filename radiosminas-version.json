@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.7/radiosminas17.apk",
-  "sha256": "eae78428c540b0e453286bf5e2a7fca5df16bf5d57e611d5e8c732e8495166c0",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/radios-minas-v1.8/radiosminas18.apk",
+  "sha256": "fd732d065f537ab32aa797551020bb633f136297dee5f21e641b55a01e7bc429",
   "size": 3240877,
-  "notes": "Player de mídia na cortina e na tela de bloqueio: arte da rádio, anterior, pausar e próxima por ícones, programa/música quando o stream manda."
+  "notes": "Logo original da emissora em 146 das 161 rádios (lista, player e cortina), agora-tocando do stream sem \"Unknown\", Sobre novo da GM Tech."
 }
