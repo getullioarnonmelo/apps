@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/guardiao-v1.4/guardiao14.apk",
-  "sha256": "abc4585aa42d358ce9b68d7a04441eaf022f10cb331a2879a0a080994b1ae380",
-  "size": 33269,
-  "notes": "Crédito de criador agora é da empresa GM Tech, com selo limpo no rodapé da tela. Sem mudança no bloqueio de chamadas, nos seus ajustes ou no histórico."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/guardiao-v1.5/guardiao15.apk",
+  "sha256": "76de782e078d876d4a330aeb49f39103ed13c56acc7a73ae54c4f34dff2a2cd6",
+  "size": 37365,
+  "notes": "Ativação do filtro para qualquer marca de aparelho: cada toque responde na tela; se a tela do sistema não aparecer, o app guia pelas configurações (Identificador de chamadas e spam) e oferece diagnóstico compartilhável."
 }
