@@ -1,7 +1,8 @@
 {
- "geradoEm": "23/12/2026",
+ "geradoEm": "27/12/2026",
  "fonte": "Radio Browser (base publica), estado Minas Gerais",
- "total": 161,
+ "total": 167,
+ "revisao": 5,
  "radios": [
   {
    "nome": "Rádio Almenara FM",
@@ -510,6 +511,17 @@
    "genero": "Notícias"
   },
   {
+   "nome": "Nossa Sertaneja FM 97,3",
+   "cidade": "Paracatu",
+   "frequencia": "97,3 FM",
+   "formato": "AAC",
+   "stream": "https://8498.brasilstream.com.br/stream?origem=site&t=1794697394401",
+   "alternativo": "",
+   "logo": "https://nossasertaneja.com.br/imagens/sem%20fundo.png",
+   "bitrate": 64,
+   "genero": "Sertanejo"
+  },
+  {
    "nome": "Radio Boa Vista 96.5 Paracatu, MG",
    "cidade": "Paracatu",
    "frequencia": "96,5 FM",
@@ -617,6 +629,72 @@
    "alternativo": "",
    "logo": "https://storage.googleapis.com/wzukusers/user-34572242/images/fav-c4fd67b18f2640959cd2194e5956a447/favicon-196x196.png",
    "bitrate": 128,
+   "genero": "Variedades"
+  },
+  {
+   "nome": "Musirama FM 92,1",
+   "cidade": "Sete Lagoas",
+   "frequencia": "92,1 FM",
+   "formato": "AAC",
+   "bitrate": 128,
+   "stream": "https://ice.fabricahost.com.br/musirama",
+   "alternativo": "",
+   "logo": "https://i.postimg.cc/MHW7KnTn/04008009698.png",
+   "genero": "Pop"
+  },
+  {
+   "nome": "Nossa Sertaneja FM 107,7",
+   "cidade": "Sete Lagoas",
+   "frequencia": "107,7 FM",
+   "formato": "AAC",
+   "bitrate": 64,
+   "stream": "https://8516.brasilstream.com.br/stream",
+   "alternativo": "",
+   "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nossasertaneja.com.br&size=128",
+   "genero": "Sertanejo"
+  },
+  {
+   "nome": "Rádio Câmara 103,5",
+   "cidade": "Sete Lagoas",
+   "frequencia": "103,5 FM",
+   "formato": "MP3",
+   "bitrate": 128,
+   "stream": "https://camarasete.mg.gov.br/stream",
+   "alternativo": "",
+   "logo": "",
+   "genero": "Notícias"
+  },
+  {
+   "nome": "Rádio Cultura 1420 AM",
+   "cidade": "Sete Lagoas",
+   "frequencia": "1420 AM",
+   "formato": "AAC",
+   "bitrate": 64,
+   "stream": "https://servidor13-2.brlogic.com:7072/live",
+   "alternativo": "",
+   "logo": "https://platform-upload.cdn-brlogic.com/249740/fbplayer/6f89f189a1df357472052cf08a07cb20.png",
+   "genero": "Variedades"
+  },
+  {
+   "nome": "Rádio Eldorado 1300 AM",
+   "cidade": "Sete Lagoas",
+   "frequencia": "1300 AM",
+   "formato": "MP3",
+   "bitrate": 128,
+   "stream": "https://hts05.brascast.com:9858/stream",
+   "alternativo": "",
+   "logo": "",
+   "genero": "Notícias"
+  },
+  {
+   "nome": "Rádio Santana FM 87,9",
+   "cidade": "Sete Lagoas",
+   "frequencia": "87,9 FM",
+   "formato": "AAC",
+   "bitrate": 64,
+   "stream": "https://stream3.svrdedicado.org/8022/stream",
+   "alternativo": "",
+   "logo": "https://www.radiosantana.com/public/77053-2025-07-28.png",
    "genero": "Variedades"
   },
   {
@@ -926,17 +1004,6 @@
    "logo": "https://nossafm105.com/apple-touch-icon.png",
    "bitrate": 128,
    "genero": "Pop"
-  },
-  {
-   "nome": "Nossa sertaneja",
-   "cidade": "",
-   "frequencia": "",
-   "formato": "AAC",
-   "stream": "https://8498.brasilstream.com.br/stream?origem=site&t=1794697394401",
-   "alternativo": "",
-   "logo": "https://nossasertaneja.com.br/imagens/sem%20fundo.png",
-   "bitrate": 64,
-   "genero": "Sertanejo"
   },
   {
    "nome": "Nova FM Gospel",
@@ -1774,6 +1841,5 @@
    "bitrate": 96,
    "genero": "Pop"
   }
- ],
- "revisao": 4
+ ]
 }
