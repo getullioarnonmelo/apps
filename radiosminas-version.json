@@ -1,8 +1,1 @@
-{
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-mg-v2.3/ondamg23.apk",
-  "sha256": "7c08ced97d999eec1b13bd30a1541b16a602a108e70ef5d2dd3cc4fbd8b44e8b",
-  "size": 3995368,
-  "notes": "Correção do fechamento durante a reprodução (biblioteca Kotlin que faltava no APK) e da fila anterior/próxima da cortina, que podia enxergar lista vazia. Recomendada para todos os aparelhos."
-}
+{"versionCode": 15, "versionName": "2.4", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-mg-v2.4/ondamg24.apk", "sha256": "30a612b5b76861d985018f10c38f515f7a1e3f240253d9610dbd1b672e03b7d3", "size": 4015991, "notes": "Onda SP chegou: menu de tres barrinhas troca entre Onda MG (170 radios) e Onda SP (314 radios provadas), favoritas dos dois estados juntas e trilha de teste com auto-check nos Ajustes."}
