@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-mg-v2.1/ondamg21.apk",
-  "sha256": "836e6420d2c8f6a06c62e18380966edf28f7a3e4c12936828bb2041d19e076a6",
-  "size": 3327720,
-  "notes": "Botão power de encerrar na notificação da cortina, alinhado ao título da rádio e com cor que acompanha a capa da estação. Um toque para a rádio, encerra o serviço e some a notificação."
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-mg-v2.2/ondamg22.apk",
+  "sha256": "7f676721ebb01407bbe5711b1da13079cb0b385c078a1587ce5013de834b6250",
+  "size": 3331816,
+  "notes": "Diagnóstico compartilhável: se o app fechar com erro, ao abrir de novo ele oferece enviar o log com um toque, com aparelho, Android e versão no cabeçalho, para identificar incompatibilidade por marca e modelo."
 }
