@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-mg-v2.2/ondamg22.apk",
-  "sha256": "7f676721ebb01407bbe5711b1da13079cb0b385c078a1587ce5013de834b6250",
-  "size": 3331816,
-  "notes": "Diagnóstico compartilhável: se o app fechar com erro, ao abrir de novo ele oferece enviar o log com um toque, com aparelho, Android e versão no cabeçalho, para identificar incompatibilidade por marca e modelo."
+  "versionCode": 14,
+  "versionName": "2.3",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onda-mg-v2.3/ondamg23.apk",
+  "sha256": "7c08ced97d999eec1b13bd30a1541b16a602a108e70ef5d2dd3cc4fbd8b44e8b",
+  "size": 3995368,
+  "notes": "Correção do fechamento durante a reprodução (biblioteca Kotlin que faltava no APK) e da fila anterior/próxima da cortina, que podia enxergar lista vazia. Recomendada para todos os aparelhos."
 }
