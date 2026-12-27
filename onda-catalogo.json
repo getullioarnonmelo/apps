@@ -1,7 +1,7 @@
 {
  "geradoEm": "27/12/2026",
  "fonte": "Radio Browser (base publica) + curadoria manual, Minas Gerais + Sao Paulo + Goias",
- "revisao": 8,
+ "revisao": 9,
  "total": 525,
  "estados": {
   "MG": {
@@ -518,7 +518,7 @@
      "formato": "MP3",
      "stream": "https://www.radios.com.br/play/playlist/24614/listen-radio.pls",
      "alternativo": "https://radio02.kingcast.com.br:7226/stream",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radios.com.br&size=128",
      "bitrate": 128,
      "genero": "Gospel",
      "uf": "MG"
@@ -1286,7 +1286,7 @@
      "formato": "AAC",
      "stream": "https://9526.brasilstream.com.br/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://98fmipatinga.com.br&size=128",
      "bitrate": 256,
      "genero": "Sertanejo",
      "uf": "MG"
@@ -2059,7 +2059,7 @@
      "formato": "MP3",
      "stream": "https://stm24.xcast.com.br:11928/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.noticiafm.com.br&size=128",
      "bitrate": 128,
      "genero": "Notícias",
      "uf": "SP"
@@ -2095,7 +2095,7 @@
      "formato": "AAC",
      "stream": "http://sd.dnip.com.br:9036/stream",
      "alternativo": "",
-     "logo": "http://www.batatais.sp.gov.br",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.difusorabatatais.com.br&size=128",
      "bitrate": 64,
      "genero": "Notícias",
      "uf": "SP"
@@ -2107,7 +2107,7 @@
      "formato": "MP3",
      "stream": "https://str.iaradio.com.br/listen/96fmbauru/mp3",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://96fmbauru.com.br&size=128",
      "bitrate": 192,
      "genero": "Variedades",
      "uf": "SP"
@@ -2119,7 +2119,7 @@
      "formato": "MP3",
      "stream": "https://paineldj5.com.br:20028/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://jovempan.com.br&size=128",
      "bitrate": 128,
      "genero": "Pop",
      "uf": "SP"
@@ -2167,7 +2167,7 @@
      "formato": "AAC",
      "stream": "https://stm2.sradios.com.br:7102/stream",
      "alternativo": "",
-     "logo": "https://adperuscapivari.mradios.com.br/",
+     "logo": "https://adperuscapivari.mradios.com.br/images/logo_site.png",
      "bitrate": 320,
      "genero": "Variedades",
      "uf": "SP"
@@ -2179,7 +2179,7 @@
      "formato": "AAC",
      "stream": "https://8402.brasilstream.com.br/stream?origem=cadenaandroid",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.dumontfm.com.br&size=128",
      "bitrate": 64,
      "genero": "Variedades",
      "uf": "SP"
@@ -2191,7 +2191,7 @@
      "formato": "AAC",
      "stream": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.jj.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -2203,7 +2203,7 @@
      "formato": "MP3",
      "stream": "http://r18.ciclano.io:9693/stream?1653871323495",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.facebook.com&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -2239,7 +2239,7 @@
      "formato": "AAC",
      "stream": "https://cast.hoost.com.br:8314/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.novadifusora.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -2263,7 +2263,7 @@
      "formato": "MP3",
      "stream": "https://stream3.svrdedicado.org/8258/stream",
      "alternativo": "",
-     "logo": "https://radionovomilenio.com.br/",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://radionovomilenio.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -2275,7 +2275,7 @@
      "formato": "MP3",
      "stream": "https://imaculada.wncast.com.br/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://radioimaculadapompeia.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -2323,7 +2323,7 @@
      "formato": "AAC",
      "stream": "https://s09.maxcast.com.br:8098/live",
      "alternativo": "https://servidor25.brlogic.com:7058/live?v=1730093845978",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radioleve.com&size=128",
      "bitrate": 128,
      "genero": "Flashback",
      "uf": "SP"
@@ -2347,7 +2347,7 @@
      "formato": "MP3",
      "stream": "https://cast4.hoost.com.br:9108/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radiometrofm.com&size=128",
      "bitrate": 128,
      "genero": "Notícias",
      "uf": "SP"
@@ -2371,7 +2371,7 @@
      "formato": "AAC",
      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.alphafm.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -2419,7 +2419,7 @@
      "formato": "AAC",
      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://cbn.globoradio.globo.com&size=128",
      "bitrate": 128,
      "genero": "Notícias",
      "uf": "SP"
@@ -2479,7 +2479,7 @@
      "formato": "AAC",
      "stream": "https://stm01.virtualcast.com.br:8000/massasaopaulo",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.massafm.com.br&size=128",
      "bitrate": 64,
      "genero": "Variedades",
      "uf": "SP"
@@ -2515,7 +2515,7 @@
      "formato": "HLS",
      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.band.com.br&size=128",
      "bitrate": 64,
      "genero": "Sertanejo",
      "uf": "SP"
@@ -2527,7 +2527,7 @@
      "formato": "AAC",
      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://novabrasilfm.com.br&size=128",
      "bitrate": 96,
      "genero": "MPB",
      "uf": "SP"
@@ -2551,7 +2551,7 @@
      "formato": "AAC",
      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ELDORADOAAC.aac",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.estadao.com.br&size=128",
      "bitrate": 64,
      "genero": "MPB",
      "uf": "SP"
@@ -2635,7 +2635,7 @@
      "formato": "MP3",
      "stream": "https://s01.svrdedicado.org:6782/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radioscalla.com.br&size=128",
      "bitrate": 192,
      "genero": "Variedades",
      "uf": "SP"
@@ -2659,7 +2659,7 @@
      "formato": "MP3",
      "stream": "https://player.transmissaodigital.com/proxy/7180/1/",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://transmissaodigital.com/img/favicon.png",
      "bitrate": 96,
      "genero": "Variedades",
      "uf": "SP"
@@ -2671,7 +2671,7 @@
      "formato": "AAC",
      "stream": "https://ice.fabricahost.com.br/topfm1041sp",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://topfmsp.com.br&size=128",
      "bitrate": 48,
      "genero": "Variedades",
      "uf": "SP"
@@ -2719,7 +2719,7 @@
      "formato": "AAC",
      "stream": "http://shout35.crossradio.com.br:8012/",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://jovempan.com.br&size=128",
      "bitrate": 96,
      "genero": "Pop",
      "uf": "SP"
@@ -2731,7 +2731,7 @@
      "formato": "MP3",
      "stream": "https://streaming.ebamix.com.br/listen/ebamix/radio.mp3?1770041585088",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radios.com.br&size=128",
      "bitrate": 192,
      "genero": "Variedades",
      "uf": "SP"
@@ -2827,7 +2827,7 @@
      "formato": "AAC",
      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.alphafm.com.br&size=128",
      "bitrate": 96,
      "genero": "MPB",
      "uf": "SP"
@@ -3127,7 +3127,7 @@
      "formato": "MP3",
      "stream": "http://sbr1.uppcast.info:9822/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radiobeiramar.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -3139,7 +3139,7 @@
      "formato": "AAC",
      "stream": "https://stm16.xcast.com.br:9496/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radiomisturacerta.com.br&size=128",
      "bitrate": 64,
      "genero": "Variedades",
      "uf": "SP"
@@ -3187,7 +3187,7 @@
      "formato": "AAC",
      "stream": "https://8758.brasilstream.com.br/stream",
      "alternativo": "",
-     "logo": "https://www.facebook.com/photo/?fbid=609917337351676&set=a.609917284018348&__tn__=%3C",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://casadoscaipiras.com.br&size=128",
      "bitrate": 128,
      "genero": "Sertanejo",
      "uf": "SP"
@@ -3199,7 +3199,7 @@
      "formato": "MP3",
      "stream": "https://servidor30.brlogic.com:8538/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://catedralfmsp.com&size=128",
      "bitrate": 96,
      "genero": "Variedades",
      "uf": "SP"
@@ -3259,7 +3259,7 @@
      "formato": "MP3",
      "stream": "https://sc4s.cdn.upx.com:8069/stream%22%20data-turbolinks-permanent",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.clubefm.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -3307,7 +3307,7 @@
      "formato": "MP3",
      "stream": "https://jpradios.com.br/stream/creators-club",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://jpradios.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -3319,7 +3319,7 @@
      "formato": "AAC",
      "stream": "http://stm01.virtualcast.com.br:8190/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "http://www.digitaljazz.com.br/wp-content/uploads/2019/08/cropped-logo-small2.png",
      "bitrate": 48,
      "genero": "MPB",
      "uf": "SP"
@@ -3331,7 +3331,7 @@
      "formato": "MP3",
      "stream": "https://servidor36.brlogic.com:8572/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://www.dixierebel.com.br/img/logotipo-webradio-dixierebel.png",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -3343,7 +3343,7 @@
      "formato": "MP3",
      "stream": "https://radiosjp.com/stream/djfumadoaovivo",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://radiosjp.com&size=128",
      "bitrate": 128,
      "genero": "Eletrônica",
      "uf": "SP"
@@ -3379,7 +3379,7 @@
      "formato": "AAC",
      "stream": "http://stm3.srvif.com:8054/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://www.escutafm.com.br/admin/assets/img/logo.png",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -3391,7 +3391,7 @@
      "formato": "AAC",
      "stream": "https://cloud1.cdnseguro.com:20492/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://estilo.fm.br&size=128",
      "bitrate": 64,
      "genero": "Variedades",
      "uf": "SP"
@@ -3403,7 +3403,7 @@
      "formato": "HLS",
      "stream": "https://radio.flashhits.com.br/hls/stream.m3u8",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://flashhits.com.br&size=128",
      "bitrate": 143,
      "genero": "Rock",
      "uf": "SP"
@@ -3487,7 +3487,7 @@
      "formato": "AAC",
      "stream": "https://stm2.voxhd.com.br:6808/stream/",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://gold947.com.br&size=128",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -3535,7 +3535,7 @@
      "formato": "AAC",
      "stream": "https://live.hunter.fm/rock_normal",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://hunter.fm&size=128",
      "bitrate": 0,
      "genero": "Rock",
      "uf": "SP"
@@ -3595,7 +3595,7 @@
      "formato": "AAC",
      "stream": "https://stream.zeno.fm/vlcraijc6yiuv",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://jovempan.com.br&size=128",
      "bitrate": 128,
      "genero": "Pop",
      "uf": "SP"
@@ -3679,7 +3679,7 @@
      "formato": "MP3",
      "stream": "https://azura.mundialmusic.net/radio/8010/radio.mp3",
      "alternativo": "",
-     "logo": "http://img.sedoparking.com/templates/logos/sedo_logo.png",
+     "logo": "",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -3703,7 +3703,7 @@
      "formato": "MP3",
      "stream": "https://stream.zeno.fm/jdet3xofeifvv",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://sites.google.com&size=128",
      "bitrate": 128,
      "genero": "Sertanejo",
      "uf": "SP"
@@ -3727,7 +3727,7 @@
      "formato": "MP3",
      "stream": "https://sc4s.cdn.upx.com:9000/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://www.ipb.org.br/img/logo_ipb3.png",
      "bitrate": 128,
      "genero": "Gospel",
      "uf": "SP"
@@ -3739,7 +3739,7 @@
      "formato": "MP3",
      "stream": "https://stream.zeno.fm/zg3ps1ckoeiuv",
      "alternativo": "",
-     "logo": "https://stream.zeno.fm/zg3ps1ckoeiuv",
+     "logo": "",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -3751,7 +3751,7 @@
      "formato": "AAC",
      "stream": "https://live9.livemus.com.br:27522/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://onobeat.com/assets/favicon.png?v=2",
      "bitrate": 128,
      "genero": "Eletrônica",
      "uf": "SP"
@@ -3763,7 +3763,7 @@
      "formato": "MP3",
      "stream": "https://trance02.stream.laut.fm/trance02",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://onoradio.com&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -3787,7 +3787,7 @@
      "formato": "MP3",
      "stream": "https://srv2.soundstream.com.br/listen/radiopopularfm/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.popularfmlitoral.com.br&size=128",
      "bitrate": 128,
      "genero": "MPB",
      "uf": "SP"
@@ -3799,7 +3799,7 @@
      "formato": "MP3",
      "stream": "https://servidor27-3.brlogic.com:8040/live?source=website",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://venceslaufm.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -3835,7 +3835,7 @@
      "formato": "AAC",
      "stream": "https://str1.castradios.com.br:10998/",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://radio365.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -3847,7 +3847,7 @@
      "formato": "AAC",
      "stream": "https://centova3.transmissaodigital.com:20030/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://radio80fm.com.br&size=128",
      "bitrate": 104,
      "genero": "Variedades",
      "uf": "SP"
@@ -3895,7 +3895,7 @@
      "formato": "MP3",
      "stream": "https://stm4.voxhd.com.br:7086/;",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://static.wixstatic.com/media/16a554_895d673f4a56453c90cdac8e48f3f0ef~mv2.png/v1/fill/w_500,h_500,al_c/16a554_895d673f4a56453c90cdac8e48f3f0ef~mv2.png",
      "bitrate": 128,
      "genero": "Flashback",
      "uf": "SP"
@@ -3943,7 +3943,7 @@
      "formato": "MP3",
      "stream": "https://stm8.voxhd.com.br:8342/",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://static.wixstatic.com/media/e75f32_135bc0da28dd494a95df6f0ed6f4a399~mv2.png/v1/fill/w_500,h_500,al_c/e75f32_135bc0da28dd494a95df6f0ed6f4a399~mv2.png",
      "bitrate": 128,
      "genero": "Pagode e samba",
      "uf": "SP"
@@ -3967,7 +3967,7 @@
      "formato": "MP3",
      "stream": "http://live2.livemus.com.br:27400/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://radioanos80.com.br&size=128",
      "bitrate": 96,
      "genero": "Variedades",
      "uf": "SP"
@@ -3991,7 +3991,7 @@
      "formato": "MP3",
      "stream": "https://kauankubaski.stream.laut.fm/kauankubaski",
      "alternativo": "",
-     "logo": "https://www.radiobateusaudade.com.br/favicon.png",
+     "logo": "https://www.radiobateusaudade.com.br/assets/logo-n7godkng.png",
      "bitrate": 128,
      "genero": "Flashback",
      "uf": "SP"
@@ -4027,7 +4027,7 @@
      "formato": "AAC",
      "stream": "https://s12.maxcast.com.br:8086/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radiobla.com.br&size=128",
      "bitrate": 64,
      "genero": "Rock",
      "uf": "SP"
@@ -4039,7 +4039,7 @@
      "formato": "MP3",
      "stream": "http://189.12.94.220/listen/r%C3%A1dio_bombou/radio.mp3",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://casadomanoel.com.br/assets/og-manoel.jpg",
      "bitrate": 128,
      "genero": "Notícias",
      "uf": "SP"
@@ -4051,7 +4051,7 @@
      "formato": "AAC",
      "stream": "https://hts03.brascast.com:8430/live",
      "alternativo": "",
-     "logo": "https://spaceks.net/sites/webradiobrazilimperial.com.br/images/logo/logo_1681801929.png",
+     "logo": "https://minharadioonline.net/contents/406/cover/logo_1681801929.png",
      "bitrate": 128,
      "genero": "Notícias",
      "uf": "SP"
@@ -4099,7 +4099,7 @@
      "formato": "AAC",
      "stream": "https://servidor34-5.brlogic.com:7240/live?source=website",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://radiocasa.net&size=128",
      "bitrate": 64,
      "genero": "Variedades",
      "uf": "SP"
@@ -4111,7 +4111,7 @@
      "formato": "MP3",
      "stream": "https://8535.brasilstream.com.br/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://radioclickfm.com.br/images/logo_1167140308.png",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -4135,7 +4135,7 @@
      "formato": "AAC",
      "stream": "https://live8.livemus.com.br:27120/",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.instagram.com&size=128",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -4159,7 +4159,7 @@
      "formato": "MP3",
      "stream": "https://servidor33.brlogic.com:8598/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radioc.com.br&size=128",
      "bitrate": 64,
      "genero": "Gospel",
      "uf": "SP"
@@ -4207,7 +4207,7 @@
      "formato": "MP3",
      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP.mp3",
      "alternativo": "",
-     "logo": "https://images.app.goo.gl/fNFY7gv7C3w9dwtWA",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.disney.com.br&size=128",
      "bitrate": 96,
      "genero": "Sertanejo",
      "uf": "SP"
@@ -4327,7 +4327,7 @@
      "formato": "AAC",
      "stream": "https://sv16.hdradios.net:6792/;",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://frequenciamaldita.com&size=128",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -4483,7 +4483,7 @@
      "formato": "AAC",
      "stream": "https://amigosdawebradio.com.br/listen/r%C3%A1dio_jemape/radio.aac",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radiojemape.com.br&size=128",
      "bitrate": 64,
      "genero": "Gospel",
      "uf": "SP"
@@ -4543,7 +4543,7 @@
      "formato": "MP3",
      "stream": "http://srv1.braudio.com.br:7308/;stream.nsv",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radio-ao-vivo.com&size=128",
      "bitrate": 256,
      "genero": "Pagode e samba",
      "uf": "SP"
@@ -4615,7 +4615,7 @@
      "formato": "AAC",
      "stream": "https://stm3.colossocast.com.br:7884/stream",
      "alternativo": "",
-     "logo": "https://www.radiomeloncarismatico.com.br",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radiomeloncarismatico.com.br&size=128",
      "bitrate": 64,
      "genero": "Variedades",
      "uf": "SP"
@@ -4783,7 +4783,7 @@
      "formato": "MP3",
      "stream": "https://stream-us-1.nuvemix.com/listen/radio_orgulho_de_voce/radio.mp3",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://nuvemix.com&size=128",
      "bitrate": 128,
      "genero": "MPB",
      "uf": "SP"
@@ -4867,7 +4867,7 @@
      "formato": "MP3",
      "stream": "https://stm1.stmsrv.com:8276/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://static.wixstatic.com/media/6e03a8_6bab9c5753a448aebf4592983ee7ed5c~mv2.jpg/v1/fill/w_1080,h_1080,al_c/6e03a8_6bab9c5753a448aebf4592983ee7ed5c~mv2.jpg",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -4891,7 +4891,7 @@
      "formato": "AAC",
      "stream": "https://cast.radiu.live:6744/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://pratafm.com.br&size=128",
      "bitrate": 128,
      "genero": "Sertanejo",
      "uf": "SP"
@@ -4903,7 +4903,7 @@
      "formato": "MP3",
      "stream": "https://s10.maxcast.com.br:8014/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radioprefacio.com&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -4915,7 +4915,7 @@
      "formato": "MP3",
      "stream": "https://jpradios.com.br/stream/radio-quarta-rock-siapopmusic",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://jpradios.com.br&size=128",
      "bitrate": 320,
      "genero": "Rock",
      "uf": "SP"
@@ -4963,7 +4963,7 @@
      "formato": "MP3",
      "stream": "http://s1.reliastream.com/proxy/radioret?mp=/stream:8076/;",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radioretro.com.br&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -4987,7 +4987,7 @@
      "formato": "MP3",
      "stream": "https://stm1.stmsrv.com:8292/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://static.wixstatic.com/media/27e32e_69fbf160103d4a1b95e100ae80cd1838~mv2.jpg/v1/fill/w_1080,h_1080,al_c/27e32e_69fbf160103d4a1b95e100ae80cd1838~mv2.jpg",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -5023,7 +5023,7 @@
      "formato": "AAC",
      "stream": "https://stream.cadena.com.br/saudadefm-santossp?dist=radios.com.br-santos",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radios.com.br&size=128",
      "bitrate": 64,
      "genero": "Variedades",
      "uf": "SP"
@@ -5035,7 +5035,7 @@
      "formato": "AAC",
      "stream": "https://s02.taaqui.org:9004/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.sb106.com.br&size=128",
      "bitrate": 64,
      "genero": "Sertanejo",
      "uf": "SP"
@@ -5059,7 +5059,7 @@
      "formato": "MP3",
      "stream": "http://station.radionanet.com:8330/stream?1713376151781",
      "alternativo": "",
-     "logo": "https://ibb.co/TrzLdmy",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radiosertanejaraiz.com.br&size=128",
      "bitrate": 128,
      "genero": "Sertanejo",
      "uf": "SP"
@@ -5191,7 +5191,7 @@
      "formato": "MP3",
      "stream": "https://stm1.colossocastpro.com.br:7116/index",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.radiotimblesom.suamidia.net&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -5251,7 +5251,7 @@
      "formato": "AAC",
      "stream": "https://sonic1.transmissaodigital.com/8026/stream?1737234940690",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.tvverbo.com&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -5263,7 +5263,7 @@
      "formato": "AAC",
      "stream": "https://servidor17-4.brlogic.com:7618/live?source=7250",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.unifev.edu.br&size=128",
      "bitrate": 32,
      "genero": "Notícias",
      "uf": "SP"
@@ -5335,7 +5335,7 @@
      "formato": "MP3",
      "stream": "https://stream.zeno.fm/pa12e428998uv",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://tun.in&size=128",
      "bitrate": 64,
      "genero": "MPB",
      "uf": "SP"
@@ -5395,7 +5395,7 @@
      "formato": "AAC",
      "stream": "https://stm9.xcast.com.br:12854/",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.rederesgatefmonline.com.br&size=128",
      "bitrate": 128,
      "genero": "Gospel",
      "uf": "SP"
@@ -5407,7 +5407,7 @@
      "formato": "MP3",
      "stream": "https://c40.radioboss.fm:8275/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://rocknagranja.com.br&size=128",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -5443,7 +5443,7 @@
      "formato": "AAC",
      "stream": "https://stm23.xcast.com.br:11524/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://romantica1.online/foto-estudio.jpg",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -5515,7 +5515,7 @@
      "formato": "MP3",
      "stream": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.vip-radios.fm&size=128",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -5527,7 +5527,7 @@
      "formato": "MP3",
      "stream": "https://stm19.voxhd.com.br:10218/stream",
      "alternativo": "",
-     "logo": "https://imgur.com/a/iHyG7hm",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://sites.google.com&size=128",
      "bitrate": 128,
      "genero": "Flashback",
      "uf": "SP"
@@ -5539,7 +5539,7 @@
      "formato": "MP3",
      "stream": "https://stream.zeno.fm/dypkmcyizhktv",
      "alternativo": "",
-     "logo": "https://stream.zeno.fm/dypkmcyizhktv",
+     "logo": "",
      "bitrate": 128,
      "genero": "Eletrônica",
      "uf": "SP"
@@ -5551,7 +5551,7 @@
      "formato": "MP3",
      "stream": "https://s09.maxcast.com.br:8046/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://spriomais.com.br&size=128",
      "bitrate": 128,
      "genero": "Notícias",
      "uf": "SP"
@@ -5563,7 +5563,7 @@
      "formato": "AAC",
      "stream": "https://streaming.fox.srv.br:8072/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://arquivos.cadena.com.br/uploads/station/vertical_logo/852856743/Design_sem_nome__32___1_.png",
      "bitrate": 64,
      "genero": "Variedades",
      "uf": "SP"
@@ -5599,7 +5599,7 @@
      "formato": "AAC",
      "stream": "https://ice.fabricahost.com.br/ternurafm",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.ternurafm.com.br&size=128",
      "bitrate": 48,
      "genero": "Notícias",
      "uf": "SP"
@@ -5635,7 +5635,7 @@
      "formato": "AAC",
      "stream": "https://hts09.brascast.com:13158/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.topmaiswebradio.com.br&size=128",
      "bitrate": 128,
      "genero": "Sertanejo",
      "uf": "SP"
@@ -5671,7 +5671,7 @@
      "formato": "MP3",
      "stream": "https://stream.zeno.fm/g4kkfwcegcptv",
      "alternativo": "",
-     "logo": "https://www.underplay.com.br/assets/logo-DrJVT2tV.png",
+     "logo": "https://www.underplay.com.br/icon-192.png",
      "bitrate": 128,
      "genero": "Variedades",
      "uf": "SP"
@@ -5683,7 +5683,7 @@
      "formato": "MP3",
      "stream": "https://stm3.srvif.com:7726/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://universitaria.fm.br&size=128",
      "bitrate": 128,
      "genero": "Pop",
      "uf": "SP"
@@ -5695,7 +5695,7 @@
      "formato": "MP3",
      "stream": "https://servidor13.brlogic.com:7262/live",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://vibemundialfm.com.br&size=128",
      "bitrate": 128,
      "genero": "Notícias",
      "uf": "SP"
@@ -5767,7 +5767,7 @@
      "formato": "MP3",
      "stream": "https://radio.vtx.tv.br/listen/vortexrock/radio.mp3",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://vtx.tv.br&size=128",
      "bitrate": 128,
      "genero": "Rock",
      "uf": "SP"
@@ -5779,7 +5779,7 @@
      "formato": "AAC",
      "stream": "https://s04.svrdedicado.org:6882/stream",
      "alternativo": "",
-     "logo": "",
+     "logo": "https://player.svrdedicado.org/site-adm-onepage/logo-6882.png",
      "bitrate": 128,
      "genero": "Sertanejo",
      "uf": "SP"
