@@ -36,6 +36,6 @@ Controle fino de volume além dos limites do sistema, só com botões grandes de
 
 ## 📻 Onda FM
 
-Rádios de MG, SP e GO numa onda só: 525 emissoras provadas tocando (Minas 170, São Paulo 314, Goiás 41), por cidade e gênero, com logo de cada estação, programa/música atual quando a emissora envia, mesmo volume entre rádios, equalizador, tema claro/escuro/automático, favoritas que atravessam estados e player na cortina com anterior/próxima. Dentro do app, cada estado é Onda MG, Onda SP ou Onda GO.
+Rádios de MG, SP e GO numa onda só: 525 emissoras provadas tocando (Minas 170, São Paulo 314, Goiás 41), por cidade e gênero, com logo de cada estação, programa/música atual quando a emissora envia, mesmo volume entre rádios, equalizador, tema claro/escuro/automático, favoritas que atravessam estados e player na cortina com anterior/pausar/próxima/power, numa notificação só. Dentro do app, cada estado é Onda MG, Onda SP ou Onda GO.
 
 **[Baixar a versão mais recente](https://github.com/getullioarnonmelo/apps/releases)**
