@@ -1,8 +1,1 @@
-{
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/explorador-v1.7/explorador17.apk",
-  "sha256": "b9468d1f5f35808f185ffe3c3f6412650dc262e2018d16f6175dec4a2f140b10",
-  "size": 83088,
-  "notes": "Crédito de criador agora é da empresa GM Tech e a tela Sobre ficou bonita e clean: ícone, nome, selo da empresa, texto curto e versão. Sem mudança no ranking das IAs ou nos seus dados."
-}
+{"versionCode": 9, "versionName": "1.8", "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/explorador-v1.8/explorador18.apk", "sha256": "f0e94518d0aa5e619f706d97c430eb2db5aab607112b7eb2a1d4d358ddde67e1", "size": 83088, "notes": "Agora só a Anthropic responde às questões, revisando as próprias respostas antes de marcar. Sem ranking: a resposta dela marca direto e o Dash mostra só o desempenho dela. Se ela falhar, nada é marcado."}
