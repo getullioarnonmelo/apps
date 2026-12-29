@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/onde-estou-v1.0/ondeestou.apk",
+  "sha256": "845ab6e624aeac4dde96d09285ecc1cd32893aca801a63a048c806b37a584407",
+  "size": 165710,
+  "notes": "Primeira versão: mapa vivo do OpenStreetMap, busca, favoritos, Estar aqui, rota andando e guia de ativação."
+}
