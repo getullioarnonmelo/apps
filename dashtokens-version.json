@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.8/dashtokens18.apk",
-  "sha256": "31d514746a77bce3cd3d30f67f7a626263ee5d1ff18568535d0d7845fc8681fa",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/dash-tokens-v1.9/dashtokens19.apk",
+  "sha256": "0427e3227bd951c3054bb1117acdffd2f00c9b66f04fae8d1153b8cf4a79ba47",
   "size": 49985,
-  "notes": "Correção de lentidão: abre mostrando os dados salvos e atualiza em segundo plano, com botão tentar de novo se a central demorar. Crédito GM Tech."
+  "notes": "Cartão RTK: percentual de economia de tokens no shell em destaque, tokens economizados, comandos rodados, hoje e por comando. Crédito GM Tech."
 }
