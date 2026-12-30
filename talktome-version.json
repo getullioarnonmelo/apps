@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.8/talktome18.apk",
-  "sha256": "c8e3e0ff79cb03a9119ed8b34bf48db01eddac0bc2b86c7a426de0fe565e8463",
-  "size": 116459,
-  "notes": "Teste de nível dinâmico: banco de 48 questões (12 por nível), sorteia 8 a cada vez sem repetir as do teste anterior, opções embaralhadas. Prova e quiz também variam, sem repetir a vez anterior. Mesmo padrão de Ouvir em toda tela e no portal."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.9/talktome19.apk",
+  "sha256": "4a3753c65c14f1ce197f3f17078c84d7fdd930127adcafdeb4b843627e368af8",
+  "size": 120555,
+  "notes": "Teste de nível dinâmico com IA (ouvir, ler, escrever, falar), parte oral com microfone grande, resultado por habilidade e trilha de teste limpa para revalidação."
 }
