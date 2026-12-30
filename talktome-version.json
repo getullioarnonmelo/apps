@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.3/talktome13.apk",
-  "sha256": "daf468aefd95547a4297aa44ea6b0516d8ac92cd563120cdc033b14c8247c837",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.4/talktome14.apk",
+  "sha256": "5b7110f001ac6117e887caaab09b3c3be3c19f0afa60cde3c4e3c2e8a0da07df",
   "size": 112363,
-  "notes": "Botão Refazer teste de nível nos Ajustes, sempre disponível. Refazer reposiciona e registra novo resultado no histórico escolar, sem apagar o anterior."
+  "notes": "Nas questões 'Como se diz...?' do teste de nível e da prova, um único botão largo 'Ouvir as opções' abaixo da pergunta, igual às questões iniciais, falando as opções em sequência. Opções de volta à largura toda, alinhadas, sem palavra quebrada."
 }
