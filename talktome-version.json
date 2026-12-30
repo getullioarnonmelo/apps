@@ -1,1 +1,8 @@
-{"versionCode":3,"versionName":"1.2","apkUrl":"https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.2/talktome12.apk","sha256":"b8ddbc2b9d3a4ed3396d88c706fb59ebc77fd1b0ed5e2eaa74b4d375af2f0b2f","size":112363,"notes":"Correcao visual: seletor de tema so com simbolos alinhados, sem opcao automatico, e fim do texto null nos Ajustes."}
+{
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.3/talktome13.apk",
+  "sha256": "daf468aefd95547a4297aa44ea6b0516d8ac92cd563120cdc033b14c8247c837",
+  "size": 112363,
+  "notes": "Botão Refazer teste de nível nos Ajustes, sempre disponível. Refazer reposiciona e registra novo resultado no histórico escolar, sem apagar o anterior."
+}
