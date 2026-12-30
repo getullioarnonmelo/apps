@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.4/talktome14.apk",
-  "sha256": "5b7110f001ac6117e887caaab09b3c3be3c19f0afa60cde3c4e3c2e8a0da07df",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.5/talktome15.apk",
+  "sha256": "150876448d8894f84a63834a7c55a8ce0e4792c6618647fdbebabcaed7352793",
   "size": 112363,
-  "notes": "Nas questões 'Como se diz...?' do teste de nível e da prova, um único botão largo 'Ouvir as opções' abaixo da pergunta, igual às questões iniciais, falando as opções em sequência. Opções de volta à largura toda, alinhadas, sem palavra quebrada."
+  "notes": "Botão de ouvir padronizado: um único '🔊 Ouvir' em toda questão e tela, com regra única de leitura — fala todo o inglês da questão, na ordem da tela, sem ler português com voz inglesa."
 }
