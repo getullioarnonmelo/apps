@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.5/talktome15.apk",
-  "sha256": "150876448d8894f84a63834a7c55a8ce0e4792c6618647fdbebabcaed7352793",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/getullioarnonmelo/apps/releases/download/talk-to-me-v1.6/talktome16.apk",
+  "sha256": "73e608d9e6e5e6e6021da080ff678741a99a131b1704026cb09016e5a0a45fca",
   "size": 112363,
-  "notes": "Botão de ouvir padronizado: um único '🔊 Ouvir' em toda questão e tela, com regra única de leitura — fala todo o inglês da questão, na ordem da tela, sem ler português com voz inglesa."
+  "notes": "Review completo de padrão pedido por Getúllio: uma forma só para cada ação no app e no portal — voltar '← destino', senha sempre com olho e regra visível, títulos com emoji no início, título de cartão único, seleção única, ouvir/falar empilhados, compartilhar com mesmo rótulo, cores e mensagens unificadas."
 }
